@@ -13,8 +13,8 @@
 |Descrição           | Valor      |
 |:------------------:|:----------:|
 | Data de início     | 19/06/2019 |
-| Data de término    | 24/06/2019 |
-| Duração            |  6 dias   |
+| Data de término    | 25/06/2019 |
+| Duração            |  7 dias   |
 | Pontos planejados  |     29     |
 
 ## **Papéis**
@@ -55,7 +55,12 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 
 ***
 ## **O que foi implementado?**
+- Criar classe Locatário
+- Criar classe Exemplar
+- Criar classe Empréstimo
+- Criar classe Configuração
 
 ## **O que não foi implementado?**
 
 ## **Dificuldades**
+- Configurar corretamente a integração contínua com o Travis, Java e Maven
