@@ -41,13 +41,13 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 | Iteração Final |     Criar classe Configuração     |    1    |       2 Dias          |  @mateustito      |<ul><li>[x] Ok </li></ul> |
 | Iteração Final |     Criar menu de Funcionalidades   |    2    |       3 Dias          | @Hilderlan       |<ul><li>[ ] Ok </li></ul> |
 | Iteração Final |     Criar funcionalidade Cadastro de Locatários     |    3    |       2 Dias          | @mateustito        |<ul><li>[x] Ok </li></ul> |
-| Iteração Final |     Criar funcionalidade Cadastro de Exemplares     |    2    |       3 Dias          | @Hilderlan       |<ul><li>[ ] Ok </li></ul> |
+| Iteração Final |     Criar funcionalidade Cadastro de Exemplares     |    2    |       3 Dias          | @Hilderlan       |<ul><li>[x] Ok </li></ul> |
 | Iteração Final |     Criar funcionalidade Cadastro de Configuração     |    3    |       3 Dias          | @pvitoraluz       |<ul><li>[x] Ok </li></ul> |
 | Iteração Final |     Criar funcionalidade Empréstimo     |    3    |       2 Dias          | @lucasvinicius1       |<ul><li>[x] Ok </li></ul> |
 | Iteração Final |     Criar funcionalidade Devolução     |    3    |       2 Dias          | @mateustito       |<ul><li>[x] Ok </li></ul> |
 | Iteração Final |     Criar funcionalidade Relatórios     |    4    |       3 Dias          | @Hilderlan       |<ul><li>[ ] Ok </li></ul> |
-| Iteração Final |     Criar funcionalidade Pesquisar     |    3    |       2 Dias          | @pvitoraluz       |<ul><li>[ ] Ok </li></ul> |
-| Iteração Final |     Criar funcionalidade Alterar Configuração     |    2    |       3 Dias          | @lucasvinicius1       |<ul><li>[ ] Ok </li></ul> |
+| Iteração Final |     Criar funcionalidade Pesquisar     |    3    |       2 Dias          | @pvitoraluz       |<ul><li>[x] Ok </li></ul> |
+| Iteração Final |     Criar funcionalidade Alterar Configuração     |    2    |       3 Dias          | @pvitoraluz       |<ul><li>[ ] Ok </li></ul> |
 
 
 
