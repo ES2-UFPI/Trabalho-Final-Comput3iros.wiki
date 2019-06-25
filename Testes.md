@@ -9,6 +9,7 @@
 - Issue#4 ( https://github.com/ES2-UFPI/Trabalho-Final-Comput3iros/issues/4 )
 - Issue#6 ( https://github.com/ES2-UFPI/Trabalho-Final-Comput3iros/issues/6 )
 - Issue#7 ( https://github.com/ES2-UFPI/Trabalho-Final-Comput3iros/issues/7 )
+- Issue#50 ( https://github.com/ES2-UFPI/Trabalho-Final-Comput3iros/issues/50 )
 - Alguns outros testes foram feitos mas não tinham uma issue específica para os mesmos.
 
 ## **Maven**
