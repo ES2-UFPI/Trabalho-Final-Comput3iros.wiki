@@ -71,7 +71,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 - Testes para todas as funcionalidades
 
 ## **O que não foi implementado?**
-- Todas as atividades definidas foram devidamente concluídas.
+- Todas as atividades definidas foram devidamente concluídas, revisadas e testadas.
 
 ## **Dificuldades**
 - Configurar corretamente a integração contínua com o Travis, Java e Maven
