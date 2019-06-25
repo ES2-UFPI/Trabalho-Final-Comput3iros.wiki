@@ -10,7 +10,7 @@
 
 ### Detalhes
 
-* O usuário só pode realizar empréstimos se uma configuração para os mesmos já estiver devidamente especificada,
+* O usuário só pode realizar empréstimos e devoluções se uma configuração para os mesmos já estiver devidamente especificada,
 a qual pode ser feita no subMenu cadastro, essa configuração envolve o preço a ser cobrado por cada dia de atraso, além de também constar a quantidade de dias que um aluno, professor ou técnico podem ficar com empréstimos de livros.
 
 ### Team
