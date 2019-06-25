@@ -2,7 +2,7 @@
 
 ### Sobre o sistema
 
-* O sistema tem como proposta simularo funcionamento de uma Biblioteca, com diversas funcionalidades.
+* O sistema tem como proposta simular o funcionamento de uma Biblioteca, com diversas funcionalidades.
 
 ### Objetivos
 
