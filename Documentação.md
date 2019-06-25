@@ -68,8 +68,10 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 - Criar funcionalidade Pesquisar
 - Criar funcionalidade Relatórios
 - Criar funcionalidade Alterar Configuração
+- Testes para todas as funcionalidades
 
 ## **O que não foi implementado?**
+- Todas as atividades definidas foram devidamente concluídas.
 
 ## **Dificuldades**
 - Configurar corretamente a integração contínua com o Travis, Java e Maven
