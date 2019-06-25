@@ -23,8 +23,8 @@ O Maven permite que um projeto construa usando seu modelo de objeto de projeto (
 
 * Para usar o JUnit em sua máquina basta ter em mente essas duas idéias:
 
-- Caso você não tenha o JUnit instalado, faça o download do arquivo junit.jar em www.junit.org, após inclua-o no classpath para compilar e rodar os programas de teste.
+- 1) Caso você não tenha o JUnit instalado, faça o download do arquivo junit.jar em www.junit.org, após inclua-o no classpath para compilar e rodar os programas de teste.
 
-- Porém o JUnit já vem configurado nas versões recentes de IDE’s como Eclipse, NetBeans, JBuilder, BlueJ e outros.
+- 2) Porém o JUnit já vem configurado nas versões recentes de IDE’s como Eclipse, NetBeans, JBuilder, BlueJ e outros.
 
 - No nosso caso, o Maven já integra o Junit para que o Travis CI faça os testes devidamente.
