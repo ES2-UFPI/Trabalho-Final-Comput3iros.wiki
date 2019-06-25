@@ -7,5 +7,7 @@ O Maven permite que um projeto construa usando seu modelo de objeto de projeto (
 
 ## **Issues Testadas**
 
+- IIsue#2 ( https://github.com/ES2-UFPI/Trabalho-Final-Comput3iros/issues/2 )
 - Issue#4 ( https://github.com/ES2-UFPI/Trabalho-Final-Comput3iros/issues/4 )
 - Issue#6 ( https://github.com/ES2-UFPI/Trabalho-Final-Comput3iros/issues/6 )
+- Issue#7 ( https://github.com/ES2-UFPI/Trabalho-Final-Comput3iros/issues/7 )
