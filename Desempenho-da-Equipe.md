@@ -23,3 +23,4 @@ Todos os membros da equipe desenvolveram partes dos sistema e fizeram testes rel
 
 ## **Documentação**
 - [Plano de iteração](https://github.com/ES2-UFPI/Trabalho-Final-Comput3iros/wiki/Documenta%C3%A7%C3%A3o)
+- [Reuniões diárias](https://docs.google.com/spreadsheets/d/1j0f-5WVr7pCYZgaSvEajkaaR-oIxoyYfNc1Cgg87Be4/edit#gid=0)
