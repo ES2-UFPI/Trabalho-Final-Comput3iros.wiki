@@ -16,3 +16,5 @@ Todos os membros da equipe desenvolveram partes dos sistema e fizeram testes rel
 - Pedro Vítor: Desenvolveu as funcionalidades Pesquisar e Configuração, e também contribuiu para criarmos os testes e com os submenus, além de validações de dados e criação das classes Exemplar e Livro.
 
 - Matheus Tito: Desenvolveu as funcionalidades referentes à locatários e devoluções, ajudou com os problemas da sintaxe na hora de ordenar os relatórios por uma determinada chave, e criou o método de multa que posteriormente apresentou problemas e foi fixado pela equipe.
+
+- Lucas Vinícius: Desenvolveu a classe Empréstimo e suas funcionalidades e também ajudou com os métodos multa e devolução. Ajudou bastante a equipe na compreensão geral do sistema além de ser o que mais sabia utilizar a classe Date na equipe, sendo então o responsável por toda a lógica/sintaxe de como utilizaríamos essa classe para verificarmos se um empréstimo tinha multa e coisas afins. Ajudou também com a validação, informando diversos pontos que necessitavam de validação.
