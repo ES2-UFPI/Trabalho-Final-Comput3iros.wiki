@@ -11,4 +11,8 @@ Todos os membros da equipe desenvolveram partes dos sistema e fizeram testes rel
 | Lucas Vinícius            |         0         |          3           |                       |               |
 
 ## **Participação de cada membro**
-- Hilderlan: Foi responsável pelo planejamento da iteração e criação das issues que foram devidamente atribuídas a cada integrante. Incluiu no sistema a integração contínua com o Travis, Maven e JUnit, e também fez a aba "Documentação" da Wiki e ajudou o time com os problemas que surgiram no processo de desenvolvimento. Desenvolveu as funcionalidades referentes à Menus, interface e Relatórios, além de ajudar a fixar o método calcular multa, que estava nos gerando alguns problemas.
+- Hilderlan: Foi responsável pelo planejamento da iteração e criação das issues que foram devidamente atribuídas a cada integrante. Incluiu no sistema a integração contínua com o Travis, Maven e JUnit, e também fez a aba "Documentação" da Wiki e ajudou o time com os problemas que surgiram no processo de desenvolvimento. Desenvolveu as funcionalidades referentes à Menus (integração dos mesmos e chamadas de um para o outro), interface (alguns dos submenus criados) e Relatórios, além de ajudar a fixar o método calcular multa, que estava nos gerando alguns problemas.
+
+- Pedro Vítor: Desenvolveu as funcionalidades Pesquisar e Configuração, e também contribuiu para criarmos os testes e com os submenus, além de validações de dados e criação das classes Exemplar e Livro.
+
+- Matheus Tito: Desenvolveu as funcionalidades referentes à locatários e devoluções, ajudou com os problemas da sintaxe na hora de ordenar os relatórios por uma determinada chave, e criou o método de multa que posteriormente apresentou problemas e foi fixado pela equipe.
