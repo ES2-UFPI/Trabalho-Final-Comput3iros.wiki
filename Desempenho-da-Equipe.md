@@ -5,10 +5,10 @@ Todos os membros da equipe desenvolveram partes dos sistema e fizeram testes rel
 ***
 |           Membros         |Atividades Abertas | Atividades Concluídas|PullRequests revisados|Bugs Corrigidos*|
 |:-------------------------:|:-----------------:|:--------------------:|:---------------------:|:-------------:|
-| Hilderlan Almeida         |         16        |          10          |           15          |       6       |
+| Hilderlan Almeida         |         16        |          8           |           15          |       6       |
 | Mateus Tito               |         6         |          6           |           12          |       0       |
-| Pedro Vítor               |         1         |          8           |           7           |       1       | 
-| Lucas Vinícius            |         0         |          3           |           0           |       0       |
+| Pedro Vítor               |         1         |          7           |           7           |       1       | 
+| Lucas Vinícius            |         0         |          2           |           0           |       0       |
 
 * PR's que possuem a label "bug fix"
 
