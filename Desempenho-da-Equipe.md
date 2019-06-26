@@ -1,4 +1,5 @@
 ## **Desempenho da Equipe**
+Todos os membros da equipe desenvolveram partes dos sistema e fizeram testes relacionados a cada funcionalidade do sistema.
 ## **Tabela de análise**
 ***
 |           Membros         |Atividades Abertas | Atividades Concluídas|Pull Requests revisados|Bugs Corrigidos|
